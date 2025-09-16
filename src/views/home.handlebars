@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Home - Productos</title>
+</head>
+<body>
+  <h1>Lista de productos</h1>
+  <ul>
+    {{#each products}}
+      <li><strong>{{this.title}}</strong> - ${{this.price}} (id: {{this.id}})</li>
+    {{/each}}
+  </ul>
+  <p><a href="/realtimeproducts">Ver productos en tiempo real</a></p>
+</body>
+</html>
